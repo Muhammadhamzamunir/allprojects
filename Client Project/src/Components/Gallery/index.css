@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Genos:wght@300&family=Montserrat:wght@700&display=swap');
+.custom-font {
+    font-family: 'Audiowide', sans-serif;
+    color: #F5F5F5;
+}
+
+.is-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+

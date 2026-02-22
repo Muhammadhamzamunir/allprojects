@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "name": "Afghanistan",
+        "iso2": "AF",
+        "emoji": "🇦🇫"
+    },
+    {
+        "id": 2,
+        "name": "United States",
+        "iso2": "US",
+        "emoji": "🇺🇸"
+    },
+    {
+        "id": 39,
+        "name": "Canada",
+        "iso2": "CA",
+        "emoji": "🇨🇦"
+    },
+    {
+        "id": 232,
+        "name": "United Kingdom",
+        "iso2": "GB",
+        "emoji": "🇬🇧"
+    },
+    {
+        "id": 158,
+        "name": "New Zealand",
+        "iso2": "NZ",
+        "emoji": "🇳🇿"
+    },
+    {
+        "id": 14,
+        "name": "Australia",
+        "iso2": "AU",
+        "emoji": "🇦🇺"
+    },
+    {
+        "id": 82,
+        "name": "Germany",
+        "iso2": "DE",
+        "emoji": "🇩🇪"
+    },
+    {
+        "id": 75,
+        "name": "France",
+        "iso2": "FR",
+        "emoji": "🇫🇷"
+    },
+    {
+        "id": 101,
+        "name": "India",
+        "iso2": "IN",
+        "emoji": "🇮🇳"
+    },
+    {
+        "id": 31,
+        "name": "Brazil",
+        "iso2": "BR",
+        "emoji": "🇧🇷"
+    },
+    {
+        "id": 142,
+        "name": "Mexico",
+        "iso2": "MX",
+        "emoji": "🇲🇽"
+    },
+    {
+        "id": 182,
+        "name": "Russia",
+        "iso2": "RU",
+        "emoji": "🇷🇺"
+    },
+    {
+        "id": 194,
+        "name": "Saudi Arabia",
+        "iso2": "SA",
+        "emoji": "🇸🇦"
+    },
+    {
+        "id": 231,
+        "name": "United Arab Emirates",
+        "iso2": "AE",
+        "emoji": "🇦🇪"
+    },
+    {
+        "id": 225,
+        "name": "Turkey",
+        "iso2": "TR",
+        "emoji": "🇹🇷"
+    },
+    {
+        "id": 107,
+        "name": "Italy",
+        "iso2": "IT",
+        "emoji": "🇮🇹"
+    },
+    {
+        "id": 207,
+        "name": "Spain",
+        "iso2": "ES",
+        "emoji": "🇪🇸"
+    },
+    {
+        "id": 167,
+        "name": "Pakistan",
+        "iso2": "PK",
+        "emoji": "🇵🇰"
+    }
+]

@@ -1,0 +1,112 @@
+.bottom-shadow {
+  box-shadow: 0 0 5px 0 rgba(0, 0, 0, 0.1);
+}
+.accordion {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  /* margin: 10px 0; */
+  /* width: 100%; */
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #ffff;
+}
+
+.accordion-title {
+  font-size: 16px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+
+
+}
+
+.accordion-title h4{
+  margin-top:10px ;
+  margin-left: 10px;
+}
+
+.accordion-title p{
+  padding: 0;
+  margin-top:10px ;
+  margin-left: 10px;
+}
+.accordion-title img{
+  width: 24px;
+  height: 24px;
+}
+
+.accordion-icon {
+  font-size: 20px;
+}
+
+.accordion-content {
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.date-picker {
+  margin-bottom: 10px;
+}
+
+.checkboxes label {
+  display: block;
+  margin: 5px 0;
+}
+
+.radios{
+  width: 500px;
+  /* background-color: red; */
+
+}
+.radios label {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.location-icon {
+  margin-left: 8px;
+}
+
+/* Custom Radio Button Styling */
+.custom-radio {
+  display: none;
+}
+
+.custom-radio + .custom-radio-span {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #000;
+  border-radius: 3px; /* Makes it a square */
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+.custom-radio:checked + .custom-radio-span::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  background-color: #000;
+  border-radius: 2px;
+}

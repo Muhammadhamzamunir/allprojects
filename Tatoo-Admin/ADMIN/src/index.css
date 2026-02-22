@@ -1,0 +1,174 @@
+@import url(./static/css/animations.css);
+@import url(./assets/css/dark-hc.css);
+@import url(./assets/css/dark-mc.css);
+@import url(./assets/css/light-hc.css);
+@import url(./assets/css/dark.css);
+@import url(./assets/css/light-mc.css);
+@import url(./assets/css/light.css);
+
+@import url(./styles/font.css);
+@import url(./styles/index.css);
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"] {
+    -webkit-appearance: none;
+    -moz-appearance: textfield !important;
+  }
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  /* color: #646cff; */
+  text-decoration: inherit;
+}
+a:hover {
+  /* color: #535bf2; */
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: start;
+  min-width: 320px;
+  /* margin-bottom: 10px; */
+  /* min-height: 100vh; */
+  overflow-x: hidden;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  /* border-radius: 8px; */
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #1B3B36;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    /* color: #747bff; */
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.blur-md {
+  filter: blur(5px);
+}
+
+.input-filed::placeholder{
+  color: #575757 !important;
+}
+textarea::placeholder
+{
+  color: #575757 !important;
+  
+}
+.input-filed{
+  padding: 12px; /* Adjust padding as needed */
+  border-radius: 5px; /* Adjust border-radius as needed */
+  outline: none;
+  border: none;
+  --tw-shadow: 0px 0px 4px 0px #0000003f;
+    --tw-shadow-colored: 0px 0px 4px 0px var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+  font-family: 'Ubuntu', sans-serif; /* Adjust font family as needed */
+  font-size: 14px;
+  color: #575757;
+  height: 45px;
+}
+th{
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Base styles for the table */
+.table-autoo {
+  width: 100%;
+}
+.table-autoo tbody {
+  display: flex;
+  flex-direction: column;
+}
+.table-autoo tr {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-bottom: 2px solid #ddd;
+  height: 75px;
+}
+.table-autoo td {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .table-autoo tr {
+    flex-direction: column;
+    height: auto;
+  }
+  .table-autoo td {
+    justify-content: flex-start;
+    width: 100%;
+  }
+}
+#timepickerFrom:before {
+  content: 'Time From:';
+  color: #9d9d9d;
+}
+
+#timepickerTill:before {
+  content: 'Time Till:';
+  color: #9d9d9d;
+}
+.rdrDefinedRangesWrapper{
+  width: 0px !important;
+}
+h2{
+  font-weight: bold !important;
+}

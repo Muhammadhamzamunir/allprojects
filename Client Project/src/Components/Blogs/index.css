@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Genos:wght@300&family=Montserrat:wght@700&display=swap');
+
+
+.btm-btn{
+display: none!important;
+}
+@media(max-width:768px){
+  .btn-fix{
+    display: none;
+  }
+  .btm-btn{
+    display: flex!important;
+    }
+
+
+}
+
+
+h1{
+    font-family: 'Montserrat', sans-serif;
+}
+
+p{
+    /* margin-bottom: 20px!important; */
+    font-family: 'Genos', sans-serif;
+    line-height: 30px;
+    /* display: flex; */
+    /* flex-wrap: wrap; */
+  /* text-align: justify; */
+ 
+    
+}
+li{
+    margin-bottom: 20px!important;
+    font-family: 'Genos', sans-serif;
+ 
+}
+
+.outer-cont{
+    width:100%;
+    background:#131313 ;
+ 
+    
+}
+.inner-cont{
+    width: 90%;
+    max-width: 1440px;
+    margin: auto;
+}
+
+  h2{
+    font-family: 'Audiowide', sans-serif;
+    color: #F5F5F5;
+  }

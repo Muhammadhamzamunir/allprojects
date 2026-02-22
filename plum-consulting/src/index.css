@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+ font-family: Inter, sans-serif;
+}
+
+
+.heading-title{
+    font-family: "Inter", Sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 55px;
+    color: #000000;
+}
+.react-multiple-carousel__arrow--left {
+left: -17px !important;
+background-color: transparent !important;
+color: #000000 !important;
+
+
+}
+.react-multiple-carousel__arrow::before {
+    color: #000000 !important;
+    background-color: transparent !important;
+    font-weight: 800;
+}
+.react-multiple-carousel__arrow--right {
+    right: -17px !important;
+    background-color: transparent !important;
+    border-radius: 50% !important;
+}
+html, body {
+  overflow-x: hidden;
+}

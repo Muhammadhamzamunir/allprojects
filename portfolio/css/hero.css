@@ -1,0 +1,596 @@
+/* HERO – BRUTALIST / WEB3 */
+.hero-wrapper {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  overflow: hidden;
+}
+
+.hero-parallax {
+  position: relative;
+  transform-style: preserve-3d;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+}
+
+/* Initial state: nothing visible until torch sequence runs */
+.hero-wrapper .hero-torch,
+.hero-wrapper .hero-torch-icon {
+  opacity: 0;
+}
+.hero-wrapper .hero-inner .hero-expertise,
+.hero-wrapper .hero-inner .hero-title,
+.hero-wrapper .hero-inner .hero-subtitle,
+.hero-wrapper .hero-inner .hero-cta,
+.hero-wrapper .hero-inner .hero-socials {
+  opacity: 0;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  transform-style: preserve-3d;
+  animation: hero-inner-float 11s ease-in-out infinite;
+}
+
+/* Torch: diagonal beam from top-right corner toward bottom-left */
+.hero-torch {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  width: 155vw;
+  height: 130vh;
+  pointer-events: none;
+  z-index: 0;
+  /* Cone: apex at top-right of element (viewport top-right), base along bottom – diagonal beam */
+  clip-path: polygon(100% 0%, 0% 40%, 52% 100%);
+  /* Bright at top-right (source), fading along diagonal toward bottom-left */
+  /* Smoky glow: same palette as hero title – white → accent → purple → cyan */
+  /* background: linear-gradient(
+    225deg,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(99, 102, 241, 0.16) 15%,
+    rgba(99, 102, 241, 0.06) 50%,
+    rgba(99, 102, 241, 0.03) 75%,
+    rgba(131, 20, 20, 0.01) 100%,
+    transparent 100%
+  ); */
+
+  background:
+    radial-gradient(
+      ellipse 70% 100% at 100% 0%,
+      rgba(255, 255, 255, 0.15) 0%,
+      rgba(168, 85, 247, 0.1) 30%,
+      rgba(99, 102, 241, 0.02) 45%,
+      rgba(56, 189, 248, 0.01) 65%,
+      transparent 85%
+    ),
+    radial-gradient(
+      ellipse 50% 80% at 95% 5%,
+      rgba(255, 255, 255, 0.20) 0%,
+      rgba(168, 85, 247, 0.08) 35%,
+      transparent 75%
+    );
+  /* Softens the edges for a natural torch glow */
+  filter: blur(8px);
+  opacity: 1;
+  box-shadow:
+    inset -40px 40px 80px rgba(168, 85, 247, 0.2),
+    inset -80px 80px 140px rgba(56, 189, 248, 0.15);
+}
+
+/* Torch icon at beam origin (top-right) */
+.hero-torch-icon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.95;
+  rotate: -35deg;
+}
+
+.hero-torch-svg {
+  display: block;
+  width: 48px;
+  height: auto;
+  max-height: 72px;
+  /* filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.8)) drop-shadow(0 0 20px rgba(168, 85, 247, 0.5)); */
+  object-fit: contain;
+}
+
+.hero-title {
+  font-family:  "Black Ops One", system-ui;
+  font-size: clamp(4.1rem, 8vw, 7.0rem);
+  font-weight: 800;
+  line-height: 1.05;
+  background: linear-gradient(90deg, rgba(44, 44, 44, 0.8) 20%, rgba(110, 112, 240, 0.8) 40%, rgb(168, 85, 247, 1) 100%);
+   
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transform-style: preserve-3d;
+  will-change: transform;
+  /* letter-spacing: -0.04em; */
+  /* animation: hero-gradient-shift 14s ease-in-out infinite alternate; */
+}
+
+.hero-name-line {
+  display: block;
+}
+
+.hero-name-piece {
+  display: inline-block;
+  padding: 0 0.06em;
+  transition: transform 0.2s ease;
+}
+
+.hero-name-accent {
+  /* text glow removed */
+  text-shadow: none;
+}
+
+.hero-name-piece:hover {
+  transform: translateY(-4px);
+  /* text glow removed */
+  text-shadow: none;
+}
+
+/* Expertise – first-view: Laravel · MERN · Vue · Next */
+.hero-expertise {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 10px 24px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--border-accent);
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.1);
+  box-shadow: 0 0 28px var(--accent-glow), inset 0 0 20px rgba(99, 102, 241, 0.06);
+}
+
+.hero-subtitle {
+  display: block;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.hero-cta {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border: 2px solid var(--accent);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px var(--accent-glow), 0 0 32px var(--accent-glow);
+}
+
+.btn-ghost {
+  color: var(--text);
+  border: 2px solid var(--border);
+  background: transparent;
+}
+
+.btn-ghost:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-2px);
+}
+
+.hero-socials {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.hero-socials a {
+  color: var(--muted);
+  font-size: 1.35rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.hero-socials a:hover {
+  color: var(--accent);
+  transform: translateY(-3px);
+  /* text glow removed */
+  text-shadow: none;
+}
+
+/* Hero stack chips – show expertise immediately */
+.hero-tech-chips {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.hero-chip {
+  padding: 7px 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  border: 1px solid var(--border-accent);
+  background: radial-gradient(circle at 30% 0%, rgba(255, 255, 255, 0.18), transparent 55%), rgba(15, 15, 25, 0.9);
+  color: var(--accent);
+  box-shadow: 0 0 14px rgba(99, 102, 241, 0.28);
+  transform-origin: center;
+}
+
+.hero-chip:nth-child(odd) {
+  background: radial-gradient(circle at 70% 0%, rgba(168, 85, 247, 0.2), transparent 55%), rgba(15, 15, 25, 0.92);
+}
+
+.hero-chip:nth-child(even) {
+  background: radial-gradient(circle at 0% 50%, rgba(56, 189, 248, 0.18), transparent 55%), rgba(15, 15, 25, 0.9);
+}
+
+.hero-chip:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 0 34px rgba(99, 102, 241, 0.55);
+}
+
+/* Floating glow orbs around hero (x.ai-inspired) */
+.hero-orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(50px);
+  opacity: 0.75;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.hero-orb-1 {
+  width: 280px;
+  height: 280px;
+  top: -60px;
+  left: 10%;
+  background: radial-gradient(circle at 30% 30%, rgba(99, 102, 241, 0.8), transparent 70%);
+  animation: hero-orb-drift-1 18s ease-in-out infinite alternate;
+}
+
+.hero-orb-2 {
+  width: 340px;
+  height: 340px;
+  bottom: -80px;
+  right: 5%;
+  background: radial-gradient(circle at 70% 20%, rgba(56, 189, 248, 0.75), transparent 70%);
+  animation: hero-orb-drift-2 20s ease-in-out infinite alternate;
+}
+
+.hero-orb-3 {
+  width: 220px;
+  height: 220px;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.65), transparent 70%);
+  animation: hero-orb-drift-3 22s ease-in-out infinite alternate;
+}
+
+@keyframes hero-inner-float {
+  0%, 100% {
+    transform: translateZ(0) translateY(0);
+  }
+  50% {
+    transform: translateZ(40px) translateY(-6px);
+  }
+}
+
+@keyframes hero-gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes hero-orb-drift-1 {
+  0% { transform: translate3d(0, 0, 0); opacity: 0.7; }
+  50% { transform: translate3d(40px, 20px, 0); opacity: 0.9; }
+  100% { transform: translate3d(10px, 50px, 0); opacity: 0.7; }
+}
+
+@keyframes hero-orb-drift-2 {
+  0% { transform: translate3d(0, 0, 0); opacity: 0.65; }
+  50% { transform: translate3d(-40px, -10px, 0); opacity: 0.9; }
+  100% { transform: translate3d(-10px, 40px, 0); opacity: 0.7; }
+}
+
+@keyframes hero-orb-drift-3 {
+  0% { transform: translate3d(-50%, 0, 0); opacity: 0.65; }
+  50% { transform: translate3d(-55%, -20px, 0); opacity: 0.9; }
+  100% { transform: translate3d(-48%, 10px, 0); opacity: 0.75; }
+}
+
+/* x.ai-style ambient glow behind hero – soft, blurred orb */
+.hero-parallax::before {
+  content: "";
+  position: absolute;
+  inset: -30%;
+  /* background: radial-gradient(ellipse 70% 60% at 50% 40%, var(--accent-glow) 0%, transparent 55%); */
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: -1;
+  filter: blur(60px);
+  animation: hero-glow-pulse 8s ease-in-out infinite;
+}
+
+@keyframes hero-glow-pulse {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(1.05); }
+}
+
+/* Torch beam angle keyframes – different cone per breakpoint */
+@keyframes hero-torch-angle-desktop {
+  100% {
+    clip-path: polygon(100% 0%, 0% 40%, 52% 100%);
+  }
+}
+
+@keyframes hero-torch-angle-tablet {
+  100% {
+    clip-path: polygon(100% 0%, 5% 45%, 55% 100%);
+  }
+}
+
+@keyframes hero-torch-angle-phone {
+  100% {
+    clip-path: polygon(100% 0%, 15% 50%, 60% 100%);
+  }
+}
+
+@keyframes hero-torch-angle-mobile {
+  100% {
+    clip-path: polygon(100% 0%, 20% 55%, 65% 100%);
+  }
+}
+
+/* ---------- Responsive: tablet ---------- */
+@media (max-width: 1024px) {
+  .hero-parallax {
+    padding: 60px 20px;
+  }
+
+  .hero-torch {
+    top: 20px;
+    right: 24px;
+    width: 140vw;
+    height: 120vh;
+    animation: hero-torch-angle-tablet 0.001s forwards;
+    filter: blur(10px);
+  }
+
+  .hero-torch-icon {
+    top: 10px;
+    right: 10px;
+    rotate: -30deg;
+  }
+
+  .hero-torch-svg {
+    width: 42px;
+    max-height: 64px;
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+  }
+
+  .hero-expertise {
+    font-size: 0.8rem;
+    padding: 8px 18px;
+    margin-bottom: 18px;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+    margin-top: 16px;
+  }
+
+  .hero-cta {
+    margin-top: 28px;
+    gap: 12px;
+  }
+
+  .btn {
+    padding: 12px 22px;
+    font-size: 0.9rem;
+  }
+
+  .hero-socials {
+    margin-top: 32px;
+    gap: 16px;
+  }
+
+  .hero-socials a {
+    font-size: 1.2rem;
+  }
+}
+
+/* ---------- Responsive: phone / large phone ---------- */
+@media (max-width: 768px) {
+  .hero-parallax {
+    padding: 48px 16px;
+  }
+
+  .hero-torch {
+    top: 12px;
+    right: 12px;
+    width: 130vw;
+    height: 110vh;
+    animation: hero-torch-angle-phone 0.001s forwards;
+    filter: blur(12px);
+  }
+
+  .hero-torch-icon {
+     top: 6px;
+     right: -6px; 
+     rotate: -25deg !important; 
+  }
+  .hero-title-piece {
+    background: linear-gradient(90deg, rgba(44, 44, 44, 0.8) 20%, rgba(110, 112, 240, 0.8) 40%, rgb(168, 85, 247) 80%, rgba(110, 112, 240) 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+    transform-style: preserve-3d !important;
+  }
+  .hero-torch-svg {
+    width: 36px;
+    max-height: 54px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.25rem, 10vw, 4rem);
+    line-height: 1.1;
+  }
+
+  .hero-expertise {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    padding: 6px 14px;
+    margin-bottom: 14px;
+    box-shadow: 0 0 28px var(--accent-glow), inset 0 0 20px rgba(99, 102, 241, 0.06);
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-top: 12px;
+  }
+
+  .hero-cta {
+    margin-top: 24px;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 12px 20px;
+    font-size: 0.88rem;
+    width: 100%;
+    max-width: 260px;
+    text-align: center;
+  }
+
+  .hero-socials {
+    margin-top: 28px;
+    gap: 14px;
+  }
+
+  .hero-socials a {
+    font-size: 1.15rem;
+  }
+
+  .hero-orb-1,
+  .hero-orb-2,
+  .hero-orb-3 {
+    width: 120px;
+    height: 120px;
+    filter: blur(35px);
+    opacity: 0.5;
+  }
+  .cursor{
+    display: none !important;
+  }
+}
+
+/* ---------- Responsive: small phone ---------- */
+@media (max-width: 480px) {
+  .hero-parallax {
+    padding: 40px 12px;
+  }
+
+  .hero-torch {
+    top: 8px;
+    right: 8px;
+    width: 120vw;
+    height: 100vh;
+    animation: hero-torch-angle-mobile 0.001s forwards;
+    filter: blur(14px);
+  }
+
+  .hero-torch-icon {
+    /* top: 4px;
+    right: 4px; */
+    /* rotate: -25deg; */
+  }
+
+  .hero-torch-svg {
+    width: 28px;
+    max-height: 42px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 11vw, 3.25rem);
+  }
+
+  .hero-expertise {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    padding: 6px 12px;
+    margin-bottom: 12px;
+    box-shadow: -12px 0 24px rgba(0, 0, 0, 0.5), 0 0 28px var(--accent-glow), inset 0 0 20px rgba(99, 102, 241, 0.06);
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+    margin-top: 10px;
+  }
+
+  .hero-cta {
+    margin-top: 20px;
+  }
+
+  .btn {
+    padding: 10px 18px;
+    font-size: 0.85rem;
+  }
+
+  .hero-socials {
+    margin-top: 24px;
+    gap: 12px;
+  }
+
+  .hero-socials a {
+    font-size: 1.1rem;
+  }
+}

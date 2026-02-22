@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "vartikproject",
+  "private_key_id": "47fcb410b678ebf0a4e3f90af4981061cf220ded",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMQcfbhL1bop2W\nDEQ8NzsiCcnR4Gk0P/OtydwaY31weHeDL+wQvd0XnL+x+lkTSzuCesiAqIB0LPUw\nlTxk0HfULX/OuJ3JBXrsY1Ha5aZIwl1ed4xapM9lXIPlfaoHzOHLkpZrvYuRPFRm\nqTX9VfiXQ9JOmktfIC9Dev6LVZ913MS2KDeuQMv1SStx/7Nb9Sarz+if+pJW105Z\nx+qUbbly23dWQAvQv/gsjCYR7PTCLL1nBX+LToT58Ox9KJfTy0Fy/wBmcS5bPaXw\n1grDTI33khhAF8XNVgRfmQXXk199EQnwzeSOYW6aNUvRz+rhMjV9lsvociVhybXr\nK+ZHjKF/AgMBAAECggEAKbF1u8PlKSrQ8vtvBEGb4u9PkHU31FAHjB5rvME5LjeQ\n4ajrDWHMGxFGeexpuUv+ijxI6CY9DjnNFM0ppkR9aUSeVZKOtqVVOaJuZ3nADxMJ\nnwpVDn2czgpr6/DSP8RdBMJXzQdEUXGYotoAaMVfOHVCHQRWxUSbETGuer+QDK0V\n3Zr7ZEy7tUMc2f5eV82C3apdoXCKA2HwJG0WVpqyFuH5XwfJjn0umMfbGphNSzHZ\njKqAzYsm79FVnvgmef+8AUr/YqO4iMSUdpP6BYubyrSZjWIdNzIGiq/PxWB5HL3a\neJtTFOVFdxHOXHPupyjOtVKVrUwqhfk8SNvhZbPfyQKBgQDsBzvVUdXwdhOxPdKE\nxYWP5d0vDDko2IFAJh14zek3I1uoJaHranEbdR7IZh6e6mSzIan4F84BJxgKeOUC\nvzIXRCyvT+m3rKx9BF7Rg96w69NziC1hmlJBgXceMOt7Su+LUINeF9x+b+0i+5+Z\n2Ws4E+XU5CcUFSRMMoo1IknZxwKBgQDdilPYqu66Rp2lM6Vh1QtKbxUn07AL6Evn\nLOCiXoTg5EkBvTr/TC6YoREmFvt9g134hXu6H8BiPUyJQVfFwtor+L3O90vSLw6/\nvvDdE2wJ/eRRiCqkA5IHHUbILV91o7eDE39WtA5Nq3BxgzdirqFSby/78lsM0Zo0\nG7Lct9A6iQKBgQDocstTcBARjEgiky8kAV9jc08cyZ31gxvvsFnwImJfIhxfgghw\nT9jq4LKbTC819MONw0aghdklO3oqvhtUVDYhwct8MGiNsqoBSW+USZnkhawuqNuA\ntznxN263thgDya4WdwmZfkhx4QsbG9J38y7sAHSl8LgnyBaCUHfaklVG+wKBgC/a\nTToj0eUSk8K3YSW8qu+tBtjPdNtdleedXfg0imc5aDuj8DZs8jOtttKPbEs0MPwZ\neRw+94NA0mNjZd4ltJKC7BzkddA0se7hA439P/z4hnTGAM/kpYo73KoogtIaRu1d\nLMhBpEVKnsMmILSEG/x+X9MACoK+U5ylzwC2A5hhAoGBAKLUxHR0EqMm3J58Fu4o\n8eNFCkbbOUcL2AqYfbRvDZGAmlPrv07km6QYQh16/ToUSDyGnxvZkFUzHsTNTFlI\nJkkuH+aMnnWi8FmrSQdbR/KIBLd3thmGdJCd7AY9yVaSUThjALOAdD9dzoNqz3rX\nU3XKhAWO7lj2ypCwfH05mJqU\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-81955@vartikproject.iam.gserviceaccount.com",
+  "client_id": "117310639656205749451",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-81955%40vartikproject.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

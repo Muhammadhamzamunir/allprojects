@@ -1,0 +1,67 @@
+.sidebar {
+  height: 100%;
+  width: 235px;
+}
+.sidebar .sidebar_menu_item {
+  margin-bottom: 25px;
+}
+
+.sidebar .sidebar_menu_item a {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  padding: 12px;
+  padding-left: 25px;
+  color: #1b3b36;
+  font-weight: 600;
+  /* border-radius: 8px; */
+  transition: all 0.1s;
+}
+
+.sidebar .sidebar_menu_item a:hover {
+  color: white;
+  background-color: #1b3b36;
+}
+
+.sidebar .sidebar_menu_item a.active {
+  color: white ;
+  background-color: #1b3b36;
+  
+}
+
+.sidebar .sidebar_menu_item a svg {
+  color: #1b3b36;
+  font-size: 23px;
+}
+
+.sidebar .sidebar_menu_item a:hover svg {
+  fill: white;
+}
+
+.sidebar .sidebar_menu_item a.active svg {
+  color: white;
+  fill: white;
+  
+
+}
+.item_child:hover{
+  background-color: rgb(255, 255, 255) !important;
+  color: black ;
+  border-left: 1px black;
+  
+}
+.item_child {
+padding-top: 12px  !important;
+padding-bottom: 12px  !important;
+padding-left: 0px  !important;
+}
+.sidebar .sidebar_menu_item:hover .sidebar-icon {
+  filter: brightness(0) invert(1);
+}
+
+
+.input-field::placeholder {
+  color: #575757; /* Placeholder color */
+}
+

@@ -1,0 +1,28 @@
+@font-face {
+    font-display: swap;
+    font-style: normal;
+    src: url("/fonts/Ubuntu-Medium.ttf");
+    font-family: "Ubuntu";
+    font-weight: 500;
+}
+@font-face {
+    font-display: swap;
+    font-style: normal;
+    src: url("/fonts/Ubuntu-Regular.ttf");
+    font-family: "Ubuntu";
+    font-weight: 400;
+}
+/* @font-face {
+    font-display: swap;
+    font-style: normal;
+    src: url("/fonts/PoppinsRegular.ttf");
+    font-family: "Poppins";
+    font-weight: 400;
+} */
+@font-face {
+    font-display: swap;
+    font-style: normal;
+    src: url("/fonts/Ubuntu-Light.ttf");
+    font-family: "Ubuntu";
+    font-weight: 300;
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome to PamperPro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Preheader (hidden preview text in inboxes) -->
+  <meta name="x-preheader"
+    content="Welcome to PamperPro - Luxury beauty services delivered to your doorstep." />
+  <style>
+    /* Email-safe base styles */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .wrapper {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 32px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+      font-family: Arial, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333333;
+      line-height: 1.6;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      font-weight: 800;
+      color: #0F172A;
+      letter-spacing: .5px;
+    }
+
+    .title {
+      margin: 8px 0 0 0;
+      font-size: 22px;
+      color: #0F172A;
+    }
+
+    .lead {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .list {
+      margin: 16px 0;
+      padding-left: 18px;
+    }
+
+    .list li {
+      margin: 8px 0;
+    }
+
+    .cta-wrap {
+      text-align: center;
+      margin: 28px 0 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0F172A;
+      color: #ffffff !important;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .muted {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .footer {
+      text-align: center;
+      color: #666;
+      font-size: 13px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+    }
+
+    /* Optional logo img style if you decide to inline via CID later */
+    .logo {
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .logo img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <div class="header">
+        <!-- If you embed a CID logo, pass { logoCid: 'pamper-logo' } and uncomment below -->
+        <!-- <span class="logo"><img src="cid:<%= typeof logoCid !== 'undefined' ? logoCid : '' %>" alt="PamperPro" /></span> -->
+        <div class="brand">PamperPro</div>
+        <h1 class="title">Welcome to PamperPro!</h1>
+      </div>
+
+      <p class="lead">Hi <strong>
+          <%= name %>
+        </strong>,</p>
+
+      <p class="lead">
+        Welcome to <strong>PamperPro</strong> — where luxury beauty meets convenience!
+        We're thrilled to have you join Nigeria's premier platform connecting you with the finest beauty professionals, 
+        all at your doorstep.
+      </p>
+
+      <p class="lead">Here's what you can look forward to:</p>
+      <ul class="list">
+        <li><strong>Luxury Beauty Services:</strong> Choose from a curated selection of top-tier beauty professionals specializing in hair, nails, makeup, skincare, and more.</li>
+        <li><strong>Delivered to You:</strong> Book appointments that fit your schedule and enjoy premium services in the comfort of your home.</li>
+        <li><strong>Trusted Professionals:</strong> All our beauty experts are verified and vetted to ensure you receive exceptional quality and care.</li>
+      </ul>
+
+      <p class="lead">Whether you're preparing for a special occasion or simply treating yourself, 
+        PamperPro is here to make luxury beauty accessible and effortless.</p>
+
+      <p class="lead">Best regards,<br />The PamperPro Team</p>
+
+      <div class="footer">
+        <p>© <%= new Date().getFullYear() %> PamperPro. All rights reserved.</p>
+        <p class="muted">This is an automated message; please do not reply.</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

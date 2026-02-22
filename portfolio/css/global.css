@@ -1,0 +1,112 @@
+/* BRUTALIST / WEB3 PORTFOLIO – GLOBAL */
+:root {
+  --bg: #0a0a0c;
+  --bg-elevated: #121218;
+  --card: #0f0f14;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-accent: rgba(124, 124, 255, 0.35);
+  --text: #f0f0f2;
+  --muted: #8a8a96;
+  --accent: rgb(99, 102, 241);
+  --accent-glow: rgba(99, 102, 241, 0.4);
+  --accent-glow-strong: rgba(99, 102, 241, 0.6);
+  --glow-soft: 0 0 60px rgba(99, 102, 241, 0.15);
+  --glow-medium: 0 0 40px rgba(99, 102, 241, 0.25);
+  --glow-text: 0 0 30px rgba(99, 102, 241, 0.35);
+  --orb-primary: rgba(99, 102, 241, 0.18);
+  --orb-secondary: rgba(139, 92, 246, 0.12);
+  --orb-tertiary: rgba(59, 130, 246, 0.08);
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* GRID OVERLAY (subtle) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* CUSTOM CURSOR */
+.cursor {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+}
+
+/* SECTIONS – CONTAINER */
+section {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 100px 28px 120px;
+}
+
+section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 40px;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+  text-shadow: 0 0 24px var(--accent-glow);
+}
+
+/* Scroll animations: GPU-friendly, respect reduced motion */
+.scroll-parallax,
+.scroll-reveal {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-parallax,
+  .scroll-reveal {
+    will-change: auto;
+  }
+}
